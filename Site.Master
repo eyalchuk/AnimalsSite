@@ -1,0 +1,30 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="AnimalsSite.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>Animals Website</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+
+<body>
+    <form id="form1" runat="server">
+
+        <div style="text-align:center; background-color:#e0ffe0; padding:10px; font-size:18px;">
+            <a href="Animals.aspx">דף ראשי</a> |
+            <a href="animal-lists.aspx">סוגי אריות</a> |
+            <a href="lifespan-table.aspx">טבלת תוחלת חיים</a> |
+            <a href="large-table.aspx">טבלה מורחבת</a> |
+            <a href="Register.aspx">טופס הרשמה</a>
+        </div>
+
+        <hr />
+
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+
+        <script src="Scripts/location.js"></script>
+
+    </form>
+</body>
+</html>

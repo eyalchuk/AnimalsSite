@@ -1,0 +1,47 @@
+﻿body {
+    background-color: lightBlue;
+    direction: rtl;
+    margin: 1cm 5cm 3cm 5cm;
+}
+
+h1 {
+    font-style: italic;
+    font-weight: bold;
+    text-align: center !important;
+}
+
+h2 {
+    text-align: right;
+    margin-top: 40px;
+    margin-bottom: 5px;
+    margin-right: 0;
+}
+
+p {
+    font-style: oblique;
+    font-weight: bolder;
+    font-size: 15pt;
+    text-align: right;
+    margin-right: 0;
+}
+
+.nav-links {
+    text-align: center !important;
+    font-size: 14pt;
+}
+
+.animal-container {
+    overflow: auto;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+.animal-img {
+    width: 300px;
+    height: auto;
+    border: 5px solid darkgreen;
+    border-radius: 10px;
+    float: right;
+    margin-left: 40px;
+    margin-right: 0;
+}
